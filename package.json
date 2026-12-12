@@ -1,0 +1,23 @@
+{
+  "name": "kasikandam-lyric-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "காசிக்காண்டம் (விருந்தோம்பல்) — 10th Std Tamil memory poem lyric video (Remotion)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Kasikandam out/kasikandam.mp4",
+    "still": "remotion still Kasikandam out/still.png --frame=300",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^5.9.3"
+  }
+}
